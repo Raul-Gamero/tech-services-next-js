@@ -6,9 +6,32 @@ import Footer from "@/components/footer"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "v0 App",
-  description: "Created with v0",
-  generator: "v0.app",
+  title: "Tech Services LLC - Digital Solutions & Technology Services",
+  description: "Transform your business with cutting-edge digital solutions. We offer web development, cloud infrastructure, cybersecurity, AI integration, and more.",
+  generator: "Next.js",
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://tech-services-next-js.vercel.app"),
+  openGraph: {
+    title: "Tech Services LLC - Digital Solutions & Technology Services",
+    description: "Transform your business with cutting-edge digital solutions. We offer web development, cloud infrastructure, cybersecurity, AI integration, and more.",
+    url: "/",
+    siteName: "Tech Services LLC",
+    images: [
+      {
+        url: "/futuristic-ai-business.png",
+        width: 1200,
+        height: 630,
+        alt: "Tech Services LLC - Digital Solutions",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Tech Services LLC - Digital Solutions & Technology Services",
+    description: "Transform your business with cutting-edge digital solutions. We offer web development, cloud infrastructure, cybersecurity, AI integration, and more.",
+    images: ["/futuristic-ai-business.png"],
+  },
 }
 
 export default function RootLayout({
